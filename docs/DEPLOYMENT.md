@@ -27,13 +27,24 @@ Any `FORGEAI_BACKEND` value supplied by the platform still takes precedence.
 
 Streamlit Cloud rebuilds the app automatically after each push to `master`.
 
+## Live deployment
+
+- URL: <https://forgeai-arcvka6z2mhbed5bkkkjsh.streamlit.app/>
+- Creator: `vaanijindal223`
+- Deployed from `master`, commit `65ceb84`, main file `streamlit_app.py`
+
 ## Verify the deployment
 
-- App health: `GET https://<app>.streamlit.app/_stcore/health` returns `ok`.
-- UI smoke test: open the app; the sidebar runtime status should show
-  `MOCK · mock`. Run **Factory → Prepare intake → Run factory** with a short
-  brief and a small document; a fresh `runs/ui_...` directory and scorecard
-  should appear in **Run history**.
+- Root and `/_stcore/health` both returned HTTP 200 on 2026-11-26. On Community
+  Cloud the health route serves the Streamlit app shell rather than the literal
+  `ok` returned by a local Streamlit server.
+- Browser smoke test: sidebar runtime status showed `MOCK · qwen3.5:4b` and
+  `API key: not configured`. A Factory run using an uploaded
+  `returns_policy.txt`, brief and three intake answers completed with final
+  score `0.981`, 3/3 answers consumed, and artifacts at
+  `/mount/src/forgeai/runs/ui_20261126_140750_adeb10`.
+- The hosted filesystem is ephemeral; run artifacts are available for the life
+  of the container, not permanently stored.
 - Artifact verifier can be run locally against any downloaded run directory:
 
 ```powershell

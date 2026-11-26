@@ -53,7 +53,7 @@ Verification basis at this update: `125 passed` from `python -m pytest -q`; `15 
 | Human checkpoint | Requester approves or edits requirements before generation proceeds. | NOT VERIFIED |
 | Factory vs human baseline | Hand-written demo agent compared with factory using evals. | NOT VERIFIED |
 | Regression mode | Documents change; old eval set re-run against regenerated agent; report what broke. | NOT VERIFIED |
-| UI and hosting | Simple Streamlit/Gradio UI plus free-tier hosting. | NOT VERIFIED (UI verified; hosting not attempted) |
+| UI and hosting | Simple Streamlit/Gradio UI plus free-tier hosting. | VERIFIED (Streamlit Community Cloud at `https://forgeai-arcvka6z2mhbed5bkkkjsh.streamlit.app/`; hosted Factory smoke test completed with 0.981) |
 
 ## Evaluation criteria from the correction brief
 

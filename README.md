@@ -80,7 +80,7 @@ python -m streamlit run ui/app.py
 
 Open <http://localhost:8501>. Use `--server.port 8502` if 8501 is busy. The app uses the locked **ForgeAI Midnight** theme: palette tokens in `.streamlit/config.toml`, the stylesheet in `ui/forgeai_theme.css`, and reusable HTML renderers in `ui/components/theme.py`. The stylesheet is installed through `st.html(Path)` so it persists across Streamlit navigation. CSS targets Streamlit `data-testid` hooks and ForgeAI-owned `forge-*` classes only; no generated emotion-cache classes are used.
 
-For Streamlit Community Cloud, deploy `streamlit_app.py` from the repository root. That entrypoint defaults to the deterministic `mock` backend so the public free-tier app needs no local Ollama server or API key. Exact repository, branch, Python version and verification steps are in `docs/DEPLOYMENT.md`.
+For Streamlit Community Cloud, deploy `streamlit_app.py` from the repository root. That entrypoint defaults to the deterministic `mock` backend so the public free-tier app needs no local Ollama server or API key. The live app is <https://forgeai-arcvka6z2mhbed5bkkkjsh.streamlit.app/>. A browser smoke test of the hosted Factory completed with score `0.981` and 3/3 intake answers consumed. Exact repository, branch, Python version and verification steps are in `docs/DEPLOYMENT.md`.
 
 The sidebar presents **ForgeAI — Agent Engineering Platform** with a compact logo mark and live runtime status. The Overview hero uses the tagline **Build · Evaluate · Optimize · Deploy.** Navigation is split into two sections:
 
