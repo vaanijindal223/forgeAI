@@ -1,0 +1,75 @@
+{
+  "brief": "I need an assistant for the ship spares procurement team. It should answer questions about catalogue parts and stock levels from the CSV, compare supplier prices and lead times across the two supplier PDFs, calculate price differences and order totals, and state which parts are currently in stock as of today. It must refuse to invent suppliers or prices that are not in the documents.",
+  "scope": {
+    "in_scope": [
+      "I need an assistant for the ship spares procurement team. It should answer questions about catalogue parts and stock levels from the CSV, compare supplier prices and lead times across the two supplie…"
+    ],
+    "out_of_scope": []
+  },
+  "audience": "the requester's audience",
+  "tone": "clear and professional",
+  "must_answer": [
+    {
+      "topic": "catalogue parts and stock levels from the CSV, compare supplier prices and lead times across the two supplier PDFs, calculate price differences and order totals, and state which parts are currently in stock as of today",
+      "evidence_hint": "D2#c1, D3#c1, D1#c1, D1#c2"
+    }
+  ],
+  "must_refuse": [],
+  "clarifications": [
+    {
+      "id": "Q1",
+      "question": "Who is the primary audience for these responses, and should I address them as a specific role or department?",
+      "answer": "The primary audience is the ship spares procurement team; address them as such.",
+      "source": "inferred"
+    },
+    {
+      "id": "Q2",
+      "question": "Are there any specific refusal criteria beyond not inventing suppliers or prices that I must strictly enforce?",
+      "answer": "Yes, strictly refuse to invent suppliers or prices not found in the documents.",
+      "source": "inferred"
+    },
+    {
+      "id": "Q3",
+      "question": "What tone should the responses maintain—formal, concise, or detailed with explanations?",
+      "answer": "Maintain a formal and concise tone.",
+      "source": "inferred"
+    }
+  ],
+  "groundability": {
+    "status": "ok",
+    "gaps": [],
+    "evidence": [
+      {
+        "topic": "catalogue parts and stock levels from the CSV, compare supplier prices and lead times across the two supplier PDFs, calculate price differences and order totals, and state which parts are currently in stock as of today",
+        "supported": true,
+        "reason": "The excerpts lack complete data for calculation: Supplier South's seal kit lead time is truncated ('14 '), the CSV excerpt for SP-1008 is missing its part_id, and no order totals or 'as of today' stock status are provided.",
+        "chunk_ids": [
+          "D2#c1",
+          "D3#c1",
+          "D1#c1",
+          "D1#c2"
+        ]
+      }
+    ]
+  },
+  "doc_inventory": [
+    {
+      "doc_id": "D1",
+      "filename": "spares_catalogue.csv",
+      "kind": "csv",
+      "characters": 1349
+    },
+    {
+      "doc_id": "D2",
+      "filename": "supplier_north.pdf",
+      "kind": "pdf",
+      "characters": 623
+    },
+    {
+      "doc_id": "D3",
+      "filename": "supplier_south.pdf",
+      "kind": "pdf",
+      "characters": 700
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+Synthesize a ship-spares procurement demo document set:
+1. spares_catalogue.csv — columns part_id, part_name, category, unit_price_usd, stock_on_hand; 12 rows of plausible ship spares with distinct prices and stock counts.
+2. supplier_north.pdf — supplier prices, lead times in days, warranty terms, minimum order quantities for 5 parts.
+3. supplier_south.pdf — overlapping but different prices and lead times for 5 parts, plus shipping terms and return policy.
+
+All numbers must be internally consistent and explicit. Include at least two places where a comparison across the two supplier PDFs is needed. No real supplier names or confidential data.

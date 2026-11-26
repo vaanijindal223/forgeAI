@@ -1,0 +1,129 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ForgeAIRequirements",
+  "type": "object",
+  "required": ["brief", "scope", "audience", "tone", "must_answer", "must_refuse", "clarifications", "groundability", "doc_inventory"],
+  "properties": {
+    "brief": {"type": "string", "minLength": 1},
+    "scope": {
+      "type": "object",
+      "required": ["in_scope", "out_of_scope"],
+      "properties": {
+        "in_scope": {"type": "array", "items": {"type": "string"}},
+        "out_of_scope": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "audience": {"type": "string"},
+    "tone": {"type": "string"},
+    "requirements_version": {"type": "integer", "minimum": 1},
+    "purpose": {"type": "string"},
+    "intent": {
+      "type": "object",
+      "required": ["intent", "rationale", "source"],
+      "properties": {
+        "intent": {"enum": ["domain_assistant", "single_question"]},
+        "rationale": {"type": "string"},
+        "source": {"type": "string"}
+      }
+    },
+    "response_policy": {"type": "string"},
+    "refusal_policy": {"type": "string"},
+    "escalation": {"type": "string"},
+    "evidence_requirements": {"type": "array", "items": {"type": "string"}},
+    "intake_consumption": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["clarification_id", "question", "answer", "consumed", "fields"],
+        "properties": {
+          "clarification_id": {"type": "string"},
+          "question": {"type": "string"},
+          "answer": {"type": "string"},
+          "consumed": {"type": "boolean"},
+          "fields": {"type": "array", "items": {"type": "string"}},
+          "reason": {"type": "string"}
+        }
+      }
+    },
+    "intake_validation": {
+      "type": "object",
+      "required": ["consumed_answers", "submitted_answers", "blocking"],
+      "properties": {
+        "consumed_answers": {"type": "integer", "minimum": 0},
+        "submitted_answers": {"type": "integer", "minimum": 0},
+        "unconsumed_answers": {"type": "array", "items": {"type": "string"}},
+        "warnings": {"type": "array", "items": {"type": "string"}},
+        "critical_missing": {"type": "array", "items": {"type": "string"}},
+        "blocking": {"type": "boolean"}
+      }
+    },
+    "must_answer": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["topic", "evidence_hint"],
+        "properties": {
+          "topic": {"type": "string", "minLength": 1},
+          "evidence_hint": {"type": "string"}
+        }
+      }
+    },
+    "must_refuse": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["topic", "reason"],
+        "properties": {
+          "topic": {"type": "string", "minLength": 1},
+          "reason": {"type": "string"}
+        }
+      }
+    },
+    "clarifications": {
+      "type": "array",
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "required": ["id", "question", "answer", "source"],
+        "properties": {
+          "id": {"type": "string"},
+          "question": {"type": "string"},
+          "answer": {"type": "string"},
+          "source": {"enum": ["requester", "inferred"]}
+        }
+      }
+    },
+    "groundability": {
+      "type": "object",
+      "required": ["status", "gaps"],
+      "properties": {
+        "status": {"enum": ["pending", "ok", "partial", "blocked"]},
+        "gaps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["topic", "reason"],
+            "properties": {
+              "topic": {"type": "string"},
+              "reason": {"type": "string"}
+            }
+          }
+        },
+        "evidence": {"type": "array", "items": {"type": "object"}}
+      }
+    },
+    "doc_inventory": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["doc_id", "filename", "kind", "characters"],
+        "properties": {
+          "doc_id": {"type": "string"},
+          "filename": {"type": "string"},
+          "kind": {"type": "string"},
+          "characters": {"type": "integer"}
+        }
+      }
+    }
+  }
+}

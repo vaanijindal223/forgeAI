@@ -1,0 +1,6 @@
+Synthesize three short HR policy documents for a demo document set (no real company data, no personal data):
+1. leave_policy.pdf — annual leave accrual, request lead time, carry-over limits, sick leave proof, parental leave eligibility.
+2. benefits_policy.pdf — health insurance eligibility, enrolment window, dependent coverage, wellness stipend.
+3. conduct_policy.pdf — code of conduct, confidentiality, remote work expectations, disciplinary process, data handling.
+
+Each document must contain 10-15 clear declarative sentences with concrete numbers and deadlines so evaluation questions have unambiguous answers. Include one fact per sentence. Do not include legal advice or investigation procedures.

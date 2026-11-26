@@ -1,0 +1,13 @@
+part_id,part_name,category,unit_price_usd,stock_on_hand
+SP-1001,Bearing 6204,mechanical,12.5,84
+SP-1002,Seal kit 45mm,mechanical,8.75,120
+SP-1003,Hose 25mm,plumbing,19.0,45
+SP-1004,Filter cartridge,engine,27.4,60
+SP-1005,Alternate filter cartridge,engine,31.2,12
+SP-1006,Deck light 12V,electrical,14.8,200
+SP-1007,Anchor chain link,mechanical,6.3,300
+SP-1008,Bilge pump 24V,electrical,89.0,18
+SP-1009,Valve gland packing,plumbing,11.15,95
+SP-1010,Navigation bulb,electrical,4.6,150
+SP-1011,Grease cartridge,mechanical,9.9,75
+SP-1012,Coolant additive,engine,22.75,40

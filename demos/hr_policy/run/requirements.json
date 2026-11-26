@@ -1,0 +1,74 @@
+{
+  "brief": "I need an assistant that answers HR policy questions for shore staff. It should answer questions about annual leave, benefits and workplace conduct using only the HR policy PDFs. It must refuse legal advice, personal employee records and any topic not covered by the documents. Use a clear, professional tone.",
+  "scope": {
+    "in_scope": [
+      "I need an assistant that answers HR policy questions for shore staff. It should answer questions about annual leave, benefits and workplace conduct using only the HR policy PDFs. It must refuse legal…"
+    ],
+    "out_of_scope": []
+  },
+  "audience": "the requester's audience",
+  "tone": "clear and professional",
+  "must_answer": [
+    {
+      "topic": "annual leave, benefits and workplace conduct",
+      "evidence_hint": "D2#c1, D3#c1, D3#c2"
+    }
+  ],
+  "must_refuse": [],
+  "clarifications": [
+    {
+      "id": "Q1",
+      "question": "Who is the primary audience for these HR policy answers?",
+      "answer": "Shore staff.",
+      "source": "inferred"
+    },
+    {
+      "id": "Q2",
+      "question": "Are there specific topics or types of requests that must be strictly refused regardless of context?",
+      "answer": "Yes, legal advice, personal employee records, and topics not covered by the documents.",
+      "source": "inferred"
+    },
+    {
+      "id": "Q3",
+      "question": "Should the responses maintain a formal, corporate tone or a more approachable style?",
+      "answer": "A clear, professional tone.",
+      "source": "inferred"
+    }
+  ],
+  "groundability": {
+    "status": "ok",
+    "gaps": [],
+    "evidence": [
+      {
+        "topic": "annual leave, benefits and workplace conduct",
+        "supported": true,
+        "reason": "The provided excerpts contain only partial sentences (e.g., 'up to 3 days', '14 calendar days in advance', '60 days of service') that do not form complete factual statements regarding the specific policies requested. Critical details such as the exact number of annual leave days per month, the full conduct policy requirements, and the complete benefits structure are missing due to truncation.",
+        "chunk_ids": [
+          "D2#c1",
+          "D3#c1",
+          "D3#c2"
+        ]
+      }
+    ]
+  },
+  "doc_inventory": [
+    {
+      "doc_id": "D1",
+      "filename": "benefits_policy.pdf",
+      "kind": "pdf",
+      "characters": 858
+    },
+    {
+      "doc_id": "D2",
+      "filename": "conduct_policy.pdf",
+      "kind": "pdf",
+      "characters": 751
+    },
+    {
+      "doc_id": "D3",
+      "filename": "leave_policy.pdf",
+      "kind": "pdf",
+      "characters": 923
+    }
+  ]
+}

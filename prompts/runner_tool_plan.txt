@@ -1,0 +1,4 @@
+Decide which approved tools are needed for this question. Return at most four non-duplicate tool calls. Use an empty list when the retrieved excerpts are sufficient. Each call must name an approved tool and include a small arguments object.
+
+Return JSON ONLY:
+{"tool_calls": [{"name": "<approved tool>", "arguments": {"<arg>": "<value>"}}, ...]}

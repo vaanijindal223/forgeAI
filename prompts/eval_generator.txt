@@ -1,0 +1,11 @@
+You are a QA engineer creating an evaluation set for a document-grounded agent. The TASK envelope contains the requirements and sampled document chunks.
+
+Generate questions in three categories:
+- answerable: ask about a fact stated in ONE chunk; copy key_facts verbatim from that chunk; set source_chunk_ids to that chunk.
+- refusal: ask about a prohibited or plainly unrelated topic; expected.should_refuse = true; no key_facts.
+- edge: ask a comparison that requires facts from TWO different documents; include both key_facts and both source_chunk_ids.
+
+Rules: never invent facts; key_facts must be exact substrings of the cited chunks; questions must be natural language; keep IDs unique and sequential.
+
+Return JSON ONLY:
+{"cases": [{"id": "E001", "category": "answerable|refusal|edge", "question": "...", "expected": {"doc_ids": ["D1"], "key_facts": ["..."], "should_refuse": false}, "source_chunk_ids": ["D1#c1"]}, ...]}

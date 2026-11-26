@@ -1,0 +1,34 @@
+Northstar Retail - Returns & Refunds Policy
+Fictional sample document for testing ForgeAI | Policy version 2.1 | Effective: 1 April 2026
+
+1. Purpose and scope
+This policy applies to retail purchases made through Northstar Retail's official website and mobile application in India. It covers eligible returns, exchanges and refunds for customers. Purchases made through third-party marketplaces are governed by the marketplace's policies unless Northstar Retail confirms otherwise in writing.
+
+2. Return window
+Customers may request a return within 10 calendar days of delivery for eligible products. The return request must be submitted through the Orders section of the Northstar Retail website or mobile application. The return window is counted from the date the order is marked delivered.
+
+3. Eligibility conditions
+A product must be unused, in its original condition, and returned with original packaging, accessories and proof of purchase. Products showing customer-caused damage, missing accessories or signs of use beyond inspection may be rejected after assessment. A return request does not guarantee approval.
+
+4. Non-returnable products
+Personal-care products, customized products, gift cards and sealed hygiene products whose seal has been opened are not eligible for return, except where the item was delivered damaged, defective or incorrect. This policy does not specify return eligibility for every product category; customers should contact support if their category is not listed.
+
+5. Damaged, defective or incorrect items
+Customers should report a damaged, defective or incorrect item within 48 hours of delivery through the support portal and provide photographs or other requested evidence. Northstar Retail may inspect the item before approving a return, replacement or refund.
+
+6. Refund processing
+Once an eligible returned item is received and approved after inspection, the refund is initiated within 5 business days. Refunds are issued to the original payment method where supported. The time taken by the bank or payment provider to credit the amount is outside Northstar Retail's control and is not specified in this policy.
+
+7. Exchanges
+Exchange requests are subject to product availability and return eligibility. If the requested replacement is unavailable, customer support may offer available alternatives or explain the options applicable to the order.
+
+8. Shipping charges
+This policy does not specify whether original shipping charges or return shipping charges are refunded in every situation. Customer support must confirm the applicable charges for an individual order.
+
+9. Escalation and exceptions
+For exceptions, disputed return decisions, missing policy details or order-specific questions, customers should contact Northstar Retail Customer Support through the official support portal. The assistant must not promise an exception, refund approval or reimbursement unless it is explicitly confirmed by an authorized support representative.
+
+10. Policy limitations
+This document does not define warranty duration, chargeback procedures, statutory legal rights, courier compensation, cancellation rules before delivery, or the refund timelines of individual banks. Those topics must not be inferred from this document.
+
+End of policy.

@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ForgeAIScorecard",
+  "type": "object",
+  "required": ["iteration", "agent_version", "overall", "by_category", "cases", "failures"],
+  "properties": {
+    "iteration": {"type": "integer", "minimum": 0},
+    "agent_version": {"type": "integer", "minimum": 1},
+    "overall": {"type": "number", "minimum": 0, "maximum": 1},
+    "by_category": {
+      "type": "object",
+      "properties": {
+        "answerable": {"type": "number", "minimum": 0, "maximum": 1},
+        "refusal": {"type": "number", "minimum": 0, "maximum": 1},
+        "edge": {"type": "number", "minimum": 0, "maximum": 1}
+      }
+    },
+    "cases": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "category", "passed", "score", "deterministic", "llm", "answer"],
+        "properties": {
+          "id": {"type": "string"},
+          "category": {"type": "string"},
+          "passed": {"type": "boolean"},
+          "score": {"type": "number"},
+          "deterministic": {"type": "object"},
+          "llm": {"type": "object"},
+          "answer": {"type": "object"}
+        }
+      }
+    },
+    "failures": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["case_id", "category", "evidence"],
+        "properties": {
+          "case_id": {"type": "string"},
+          "category": {"type": "string"},
+          "evidence": {"type": "string"}
+        }
+      }
+    }
+  }
+}

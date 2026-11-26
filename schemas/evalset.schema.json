@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ForgeAIEvalSet",
+  "type": "object",
+  "required": ["eval_set_id", "generated_by", "cases"],
+  "properties": {
+    "eval_set_id": {"type": "string"},
+    "generated_by": {
+      "type": "object",
+      "required": ["model", "prompt_hash", "seed"],
+      "properties": {
+        "model": {"type": "string"},
+        "prompt_hash": {"type": "string"},
+        "seed": {"type": "integer"}
+      }
+    },
+    "cases": {
+      "type": "array",
+      "minItems": 20,
+      "items": {
+        "type": "object",
+        "required": ["id", "category", "question", "expected", "source_chunk_ids"],
+        "properties": {
+          "id": {"type": "string"},
+          "category": {"enum": ["answerable", "refusal", "edge"]},
+          "question": {"type": "string", "minLength": 8},
+          "expected": {
+            "type": "object",
+            "required": ["doc_ids", "key_facts", "should_refuse"],
+            "properties": {
+              "doc_ids": {"type": "array", "items": {"type": "string"}},
+              "key_facts": {"type": "array", "items": {"type": "string"}},
+              "should_refuse": {"type": "boolean"}
+            }
+          },
+          "source_chunk_ids": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    }
+  }
+}

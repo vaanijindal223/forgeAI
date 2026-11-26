@@ -1,0 +1,8 @@
+{"ts": 0.001, "stage": "start", "backend": "ollama/qwen3.5:4b", "brief_chars": 309, "config": {"backend": "ollama", "model": "qwen3.5:4b", "ollama_host": "http://127.0.0.1:11434", "api_key": "***", "api_base": "https://api.openai.com/v1", "timeout": 120, "seed": 17, "max_iterations": 3, "max_questions": 5, "min_eval_cases": 20, "budget_tokens": 400000, "budget_seconds": 3600}}
+{"ts": 0.05, "stage": "ingest", "documents": 3, "chunks": 4}
+{"ts": 18.513, "stage": "interview", "questions": 3}
+{"ts": 24.236, "stage": "groundability", "status": "ok", "gaps": 0}
+{"ts": 46.008, "stage": "generate_agent", "tools": [], "top_k": 3}
+{"ts": 134.008, "stage": "eval_generated", "cases": 21}
+{"ts": 418.226, "stage": "eval_run", "iteration": 0, "overall": 0.975, "failures": 0, "categories": {}, "budget": {"estimated_tokens": 48555, "token_limit": 400000, "elapsed_seconds": 418.23, "seconds_limit": 3600, "exceeded": false}}
+{"ts": 418.293, "stage": "done", "final_score": 0.975, "version": 1}
